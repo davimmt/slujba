@@ -1,35 +1,36 @@
 {
-  "titulo": "23º Domingo após o Pentecostes / Santo Grande Mártir Demétrio / Comemoração do Grande Terremoto de Constantinopla (740)",
-  "tom": "6",
+  "titulo": "24º Domingo após o Pentecostes / Santos Mártires Acindino, Pegásio, Anempodisto, Aftônio e Elpidéforo",
+  "tom": "7",
   "antifonas_ids": [],
   "verso_entrada_id": null,
   "troparios_ids": [
-    "d6",
-    "terremoto",
-    "demetrio"
+    "d7",
+    "zinaida_filonila",
+    "acindino_companheiros"
   ],
   "kontakions_ids": [
-    "d6",
-    "demetrio",
-    "terremoto"
+    "d7",
+    "zinaida_filonila",
+    "acindino_companheiros",
+    "admiravel_protetora"
   ],
   "trisagio_id": null,
-  "prokimeno1_id": "d6",
-  "prokimeno_verso_id": "sl27-1",
-  "prokimeno2_id": "sl63-11",
+  "prokimeno1_id": "d7",
+  "prokimeno_verso_id": "sl28-1",
+  "prokimeno2_id": "sl15-3",
   "aleluia1": {
-    "id": "sl59-3",
-    "tom": "4"
+    "id": "sl91-2",
+    "tom": "7"
   },
   "aleluia2": {
-    "id": "sl59-4",
-    "tom": "4"
+    "id": "sl91-3",
+    "tom": "7"
   },
   "aleluia3": {
-    "id": "sl91-12",
+    "id": "sl33-18",
     "tom": "4"
   },
   "megalinario": "",
-  "versos_comunhao_id": "justos_memoria_rumores",
+  "versos_comunhao_id": "justos_louvor",
   "vimos_a_luz_id": null
 }
