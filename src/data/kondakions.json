@@ -102,7 +102,7 @@
   "apresentacao_mae_de_deus": {
     "titulo": "da Apresentação da Mãe de Deus ao Templo de Jerusalém",
     "tom": "4",
-    "versos": "O templo puríssimo do Salvador, / Sua preciosa câmara nupcial, / Tesouro sagrado da glória de Deus. / É hoje conduzida a casa do Senhor, / transportando nela a graça do Espírito Divino. / E diante dela os anjos de Deus clamam: // “é este o tabernáculo celeste!"
+    "versos": "O templo puríssimo do Salvador, / Sua preciosa câmara nupcial, / Tesouro sagrado da glória de Deus. / É hoje conduzida a casa do Senhor, / transportando nela a graça do Espírito Divino. / E diante dela os anjos de Deus clamam: // é este o tabernáculo celeste!"
   },
   "transfiguracao": {
     "titulo": "da Transfiguração do Senhor",
@@ -213,5 +213,10 @@
     "titulo": "ao Santo Apóstolo e Evangelista Mateus",
     "tom": "4",
     "versos": "Despojando-te do jugo do ofício de publicano, / assumiste o jugo da justiça / e revelaste-te um excelentíssimo mercador, / trazendo a sabedoria do alto como riqueza. / Por isso, proclamaste a Palavra da Verdade, /e pregrando a hora do Juízo // reanimaste as almas dos abatidos."
+  },
+  "alexandre_nevsky": {
+    "titulo": "ao Santo e Justo Príncipe Alexandre Nevsky",
+    "tom": "4",
+    "versos": "Assim como os teus parentes Bóris e Gleb a ti se manifestaram, / trazendo-te auxílio celestial / quando combateste contra Velgar, o sueco, e os seus guerreiros, / assim, também agora, ó bem-aventurado Alexandre, vem em socorro do teu povo, // e luta contra aqueles que se levantam contra nós."
   }
 }

@@ -1,37 +1,37 @@
 {
-  "titulo": "26º Domingo após o Pentecostes / Santo Apóstolo e Evangelista Mateus",
-  "tom": "1",
+  "titulo": "27º Domingo após o Pentecostes / São Alexandre Nevsky / Pós-festa da Apresentação da Mãe de Deus",
+  "tom": "2",
   "antifonas_ids": [],
   "verso_entrada_id": null,
   "troparios_ids": [
-    "d1",
+    "d2",
+    "apresentacao_mae_de_deus",
     "zinaida_filonila",
-    "mateus"
+    "alexandre_nevsky"
   ],
   "kontakions_ids": [
-    "d1",
+    "d2",
     "zinaida_filonila",
-    "mateus",
-    "admiravel_protetora"
+    "alexandre_nevsky",
+    "apresentacao_mae_de_deus"
   ],
   "trisagio_id": null,
-  "prokimeno1_id": "d1",
-  "prokimeno_verso_id": "sl32-1",
-  "prokimeno2_id": "sl18-5",
+  "prokimeno1_id": "d2",
+  "prokimeno_verso_id": "sl117-18",
+  "prokimeno2_id": "sl115-15",
   "aleluia1": {
-    "id": "sl17-48",
-    "tom": "1"
+    "id": "sl19-1",
+    "tom": "2"
   },
   "aleluia2": {
-    "id": "sl17-51",
-    "tom": "1"
+    "id": "sl19-9",
+    "tom": "2"
   },
   "aleluia3": {
-    "id": "sl88-6",
-    "tom": "1"
+    "id": "sl111-1",
+    "tom": "6"
   },
-  "megalinario": "",
-  "versos_comunhao_id": "som_palavras",
+  "megalinario": "apresentacao_mae_de_deus",
+  "versos_comunhao_id": "justos_memoria_rumores",
   "vimos_a_luz_id": null
 }
-
