@@ -4,14 +4,16 @@ import config from "../../config.json";
 import referenciasRessurecionais from "../data/hinos-referencia.json";
 import antifonas from "../data/antifonas.json";
 import versosEntrada from "../data/versos-entrada.json";
-import troparios from "../data/troparios.json";
-import kontakia from "../data/kondakions.json";
+import hinos from "virtual:hinos";
 import trisagios from "../data/trisagios.json";
 import prokimenos from "../data/prokimenos.json";
 import versos from "../data/versos.json";
 import megalinarios from "../data/megalinarios.json";
 import versosComunhao from "../data/versos-comunhao.json";
 import vimosALuzData from "../data/vimos-a-luz.json";
+
+const troparios = hinos.troparios;
+const kontakia = hinos.kondakions;
 
 let previousTom = config.tom;
 
