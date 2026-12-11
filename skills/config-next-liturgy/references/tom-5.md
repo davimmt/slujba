@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"5"`
 - **Hino de Referência**: `"Fiéis, cantemos e adoremos o Verbo"`
-- **Tropário**: `"d5"`
-- **Kondákio**: `"d5"`
+- **Tropário**: `"ressurrecional_t5"`
+- **Kondákio**: `"ressurrecional_t5"`
 - **Prokímeno**: `"d5"`
 - **Verso do Prokímeno**: `"sl11-2"`
 - **Aleluia 1**: `{"id": "sl88-2", "tom": "5"}`

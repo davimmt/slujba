@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"1"`
 - **Hino de Referência**: `"Salva, Senhor, o Seu povo"`
-- **Tropário**: `"d1"`
-- **Kondákio**: `"d1"`
+- **Tropário**: `"ressurrecional_t1"`
+- **Kondákio**: `"ressurrecional_t1"`
 - **Prokímeno**: `"d1"`
 - **Verso do Prokímeno**: `"sl32-1"`
 - **Aleluia 1**: `{"id": "sl17-48", "tom": "1"}`

@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"3"`
 - **Hino de Referência**: `"Alegrem-se os Céus"`
-- **Tropário**: `"d3"`
-- **Kondákio**: `"d3"`
+- **Tropário**: `"ressurrecional_t3"`
+- **Kondákio**: `"ressurrecional_t3"`
 - **Prokímeno**: `"d3"`
 - **Verso do Prokímeno**: `"sl46-2"`
 - **Aleluia 1**: `{"id": "sl30-2", "tom": "3"}`

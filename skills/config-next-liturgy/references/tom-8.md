@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"8"`
 - **Hino de Referência**: `"Mais honrada que os Querubins"`
-- **Tropário**: `"d8"`
-- **Kondákio**: `"d8"`
+- **Tropário**: `"ressurrecional_t8"`
+- **Kondákio**: `"ressurrecional_t8"`
 - **Prokímeno**: `"d8"`
 - **Verso do Prokímeno**: `"sl75-2"`
 - **Aleluia 1**: `{"id": "sl94-1", "tom": "8"}`

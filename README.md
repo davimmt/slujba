@@ -32,11 +32,11 @@ Exemplo:
   "titulo": "4º Domingo após o Pentecostes",
   "tom": "2",
   "troparios_ids": [
-    "d2",
+    "ressurrecional_t2",
     "zinaida_filonila"
   ],
   "kontakions_ids": [
-    "d2",
+    "ressurrecional_t2",
     "zinaida_filonila",
     "protetora_cristaos"
   ],
@@ -51,10 +51,13 @@ Os textos litúrgicos estão organizados em arquivos JSON em `src/data/`:
 
 ```
 src/data/
-├── troparios.json
-├── kondakions.json
-└── prokimenos.json
+├── prokimenos.json
+└── ...
 ```
+
+Tropários e kondákios não ficam aqui: vêm do `slujb-api` publicado (`https://davimmt.github.io/slujb-api`).
+O build busca só os hinos citados no `config.json`, uma vez, e os entrega à página (`virtual:hinos`, em `astro.config.mjs`).
+Nada disso é gravado no repositório nem em `dist/`. `SLUJB_API_URL` troca a origem.
 
 Cada item é identificado por uma chave única, utilizada no `config.json`.
 

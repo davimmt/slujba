@@ -35,22 +35,18 @@ Consulte a pasta `references/` para carregar rapidamente os textos e identificad
 ### 3. Verificar e Inserir Textos em `src/data/`
 Verifique se todas as chaves necessárias existem nos arquivos JSON de `src/data/`. Caso algum hino ou verso do saintjonah.org não exista, traduza para PT-BR e cadastre no respectivo arquivo:
 
-- `src/data/troparios.json`:
-  ```json
-  "santo_exemplo": {
-    "titulo": "ao Santo Mártir Exemplo",
-    "tom": "4",
-    "versos": "Texto em português / dividido em pausas litúrgicas // e cadência final."
-  }
+- Tropários e kondákios **não ficam mais no slujba**. Cadastre-os em `../slujb-api/data/troparios.yaml` e `../slujb-api/data/kondakios.yaml` e publique (o slujba lê o Pages). O build busca só os hinos citados no `config.json`, uma vez, e não grava arquivo de dados.
+  ```yaml
+  santo_exemplo:
+    fonte: 2
+    titulo: ao Santo Mártir Exemplo
+    tom: 4
+    versos:
+    - - Texto em português,
+      - dividido em pausas litúrgicas
+    - - e cadência final.
   ```
-- `src/data/kondakions.json`:
-  ```json
-  "santo_exemplo": {
-    "titulo": "ao Santo Mártir Exemplo",
-    "tom": "2",
-    "versos": "Texto em português / com as pausas litúrgicas // adequadas."
-  }
-  ```
+  - Os ressurrecionais de tom usam o id do slujb-api: `ressurrecional_t1`..`ressurrecional_t8`.
 - `src/data/prokimenos.json`:
   ```json
   "ref_id": {
@@ -124,8 +120,8 @@ Preencha o arquivo `config.json` na raiz do projeto com o esquema esperado por `
   "tom": "4",
   "antifonas_ids": [],
   "verso_entrada_id": null,
-  "troparios_ids": ["d4", "dormicao", "zinaida_filonila"],
-  "kontakions_ids": ["d4", "zinaida_filonila", "miron_cizico", "dormicao"],
+  "troparios_ids": ["ressurrecional_t4", "dormicao", "zinaida_filonila"],
+  "kontakions_ids": ["ressurrecional_t4", "zinaida_filonila", "miron_cizico", "dormicao"],
   "trisagio_id": null,
   "prokimeno1_id": "d4",
   "prokimeno_verso_id": "sl103-1",
@@ -140,8 +136,8 @@ Preencha o arquivo `config.json` na raiz do projeto com o esquema esperado por `
 ```
 
 #### Regras de Ordem dos Hinos:
-- **Tropários**: Ressurreição (`d<tom>`) → Festa/Pós-festa → Templo/Padroeiro → Santos do dia.
-- **Kondákios**: Ressurreição (`d<tom>`) → Templo/Padroeiro → Santos do dia (*Glória ao Pai...* no penúltimo) → Festa/Theotokion (*E agora e sempre...* no último).
+- **Tropários**: Ressurreição (`ressurrecional_t<tom>`) → Festa/Pós-festa → Templo/Padroeiro → Santos do dia.
+- **Kondákios**: Ressurreição (`ressurrecional_t<tom>`) → Templo/Padroeiro → Santos do dia (*Glória ao Pai...* no penúltimo) → Festa/Theotokion (*E agora e sempre...* no último).
 - Se não houver Kondákio festivo no final, utilize `"admiravel_protetora"`.
 - **Verso de Entrada, Triságio e Vimos a Luz**: Devem ser `null` nos domingos comuns para não serem exibidos; preencha apenas quando houver substituição festiva própria (ex: `"elevacao_da_cruz"`, `"pascoa"`).
 

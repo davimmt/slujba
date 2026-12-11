@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"7"`
 - **Hino de Referência**: `"Pela Cruz destruíste a morte"`
-- **Tropário**: `"d7"`
-- **Kondákio**: `"d7"`
+- **Tropário**: `"ressurrecional_t7"`
+- **Kondákio**: `"ressurrecional_t7"`
 - **Prokímeno**: `"d7"`
 - **Verso do Prokímeno**: `"sl28-1"`
 - **Aleluia 1**: `{"id": "sl91-2", "tom": "7"}`

@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"6"`
 - **Hino de Referência**: `"Acima do Teu túmulo"` (Dogmática: `"Rei dos Céus, Consolador"`)
-- **Tropário**: `"d6"`
-- **Kondákio**: `"d6"`
+- **Tropário**: `"ressurrecional_t6"`
+- **Kondákio**: `"ressurrecional_t6"`
 - **Prokímeno**: `"d6"`
 - **Verso do Prokímeno**: `"sl28-1"` ou `"sl27-1"`
 - **Aleluia 1**: `{"id": "sl90-1", "tom": "6"}`

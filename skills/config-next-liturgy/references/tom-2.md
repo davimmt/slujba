@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"2"`
 - **Hino de Referência**: `"Ó Vida Imortal, sofrendo a morte"`
-- **Tropário**: `"d2"`
-- **Kondákio**: `"d2"`
+- **Tropário**: `"ressurrecional_t2"`
+- **Kondákio**: `"ressurrecional_t2"`
 - **Prokímeno**: `"d2"`
 - **Verso do Prokímeno**: `"sl117-18"`
 - **Aleluia 1**: `{"id": "sl19-1", "tom": "2"}`

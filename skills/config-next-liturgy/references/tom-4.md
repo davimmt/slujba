@@ -3,8 +3,8 @@
 ## Identificadores no Sistema
 - **Tom**: `"4"`
 - **Hino de Referência**: `"As santas mulheres discípulas do Senhor"`
-- **Tropário**: `"d4"`
-- **Kondákio**: `"d4"`
+- **Tropário**: `"ressurrecional_t4"`
+- **Kondákio**: `"ressurrecional_t4"`
 - **Prokímeno**: `"d4"`
 - **Verso do Prokímeno**: `"sl103-1"`
 - **Aleluia 1**: `{"id": "sl44-5", "tom": "4"}`
