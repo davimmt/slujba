@@ -1,37 +1,34 @@
 {
-  "titulo": "27º Domingo após o Pentecostes / São Alexandre Nevsky / Pós-festa da Apresentação da Mãe de Deus",
-  "tom": "2",
+  "titulo": "28º Domingo após o Pentecostes / Santo e Louvadíssimo Apóstolo André, o Primeiro Chamado",
+  "tom": "3",
   "antifonas_ids": [],
   "verso_entrada_id": null,
   "troparios_ids": [
-    "ressurrecional_t2",
-    "apresentacao_mae_de_deus",
-    "zinaida_filonila",
-    "alexandre_nevsky"
+    "ressurrecional_t3",
+    "andre_primeiro_chamado"
   ],
   "kontakions_ids": [
-    "ressurrecional_t2",
-    "zinaida_filonila",
-    "alexandre_nevsky",
-    "apresentacao_mae_de_deus"
+    "ressurrecional_t3",
+    "andre_primeiro_chamado",
+    "admiravel_protetora"
   ],
   "trisagio_id": null,
-  "prokimeno1_id": "d2",
-  "prokimeno_verso_id": "sl117-18",
-  "prokimeno2_id": "sl115-15",
+  "prokimeno1_id": "d3",
+  "prokimeno_verso_id": "sl46-2",
+  "prokimeno2_id": "sl18-5",
   "aleluia1": {
-    "id": "sl19-1",
-    "tom": "2"
+    "id": "sl30-2",
+    "tom": "3"
   },
   "aleluia2": {
-    "id": "sl19-9",
-    "tom": "2"
+    "id": "sl30-3",
+    "tom": "3"
   },
   "aleluia3": {
-    "id": "sl111-1",
-    "tom": "6"
+    "id": "sl88-6",
+    "tom": "1"
   },
-  "megalinario": "apresentacao_mae_de_deus",
-  "versos_comunhao_id": "justos_memoria_rumores",
+  "megalinario": "",
+  "versos_comunhao_id": "som_palavras",
   "vimos_a_luz_id": null
 }
