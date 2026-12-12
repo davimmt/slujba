@@ -3,13 +3,13 @@
 // SLUJB_API_URL troca a origem, por exemplo para testar contra outra cópia.
 const API_URL = (process.env.SLUJB_API_URL ?? "https://davimmt.github.io/slujb-api").replace(/\/$/, "");
 
-// Formato do slujb-api: lista de blocos, cada bloco é uma lista de linhas.
-// Formato usado pela página: linhas separadas por " / ", blocos separados por " // ".
+// O slujb-api já entrega `versos` como string: linhas separadas por " / ", blocos por " // ".
+// É o mesmo formato que a página usa, então só o tom vira string.
 function compacto(item) {
   return {
     titulo: item.titulo,
     tom: String(item.tom),
-    versos: item.versos.map((bloco) => bloco.join(" / ")).join(" // "),
+    versos: item.versos,
   };
 }
 
