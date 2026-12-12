@@ -3,13 +3,13 @@
 // SLUJB_API_URL troca a origem, por exemplo para testar contra outra cópia.
 const API_URL = (process.env.SLUJB_API_URL ?? "https://davimmt.github.io/slujb-api").replace(/\/$/, "");
 
-// O slujb-api já entrega `versos` como string: linhas separadas por " / ", blocos por " // ".
+// O slujb-api já entrega `texto` como string: linhas separadas por " / ", blocos por " // ".
 // É o mesmo formato que a página usa, então só o tom vira string.
 function compacto(item) {
   return {
     titulo: item.titulo,
     tom: String(item.tom),
-    versos: item.versos,
+    versos: item.texto,
   };
 }
 
